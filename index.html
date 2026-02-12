@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Co-Formation - Premier Matching Platform</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Inter:wght@100..900&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --charcoal: #121212;
+      --slate-blue: #1D3557;
+      --amber: #FFB703;
+      --amber-hover: #FB8500;
+      --slate-light: #457B9D;
+    }
+
+    body {
+      font-family: 'Inter', 'Cairo', sans-serif;
+      background-color: var(--charcoal);
+      color: #E0E0E0;
+    }
+
+    .bg-charcoal {
+      background-color: var(--charcoal);
+    }
+
+    .bg-slate-blue {
+      background-color: var(--slate-blue);
+    }
+
+    .bg-amber {
+      background-color: var(--amber);
+    }
+
+    .hover-bg-amber:hover {
+      background-color: var(--amber-hover);
+    }
+
+    .text-amber {
+      color: var(--amber);
+    }
+
+    .border-amber {
+      border-color: var(--amber);
+    }
+
+    .border-slate {
+      border-color: var(--slate-blue);
+    }
+
+    /* Smooth transitions */
+    .transition-all-300 {
+      transition: all 0.3s ease-in-out;
+    }
+
+    .font-cairo {
+      font-family: 'Cairo', sans-serif;
+    }
+
+    .font-inter {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="root">
+    <p style="color:white;padding:40px;font-size:24px;">Loading Co-Formation...</p>
+  </div>
+  <script>
+    window.onerror = function (msg, url, line, col, error) {
+      document.getElementById('root').innerHTML = '<pre style="color:red;padding:40px;">' + msg + '\n' + url + ':' + line + '\n' + (error ? error.stack : '') + '</pre>';
+    };
+  </script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
